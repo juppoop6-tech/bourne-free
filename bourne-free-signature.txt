@@ -1,0 +1,18 @@
+   .-----------.
+  /  BOURNE     \
+ |   FREE  *  V1 |
+  \  Eagle747007/
+   '-----------'
+
+BOURNE FREE — V1
+Bourne on the bayou.
+We do good by you.
+
+A Debian-based build for Androids, and the other devices beside them: a small, plain room of tools for learning Linux, keeping a watch, and minding your own house — made for beginner hands, in plain words.
+
+Free software — free to use, copy, share, and change.
+Built slow, steady, honest and true.
+By Eagle747007's hand — sealed and signed.
+Seal (SHA-256): (to be cut at roll time)
+
+File mark (inside her files): == B F ==
