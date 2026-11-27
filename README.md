@@ -43,7 +43,7 @@ All of this happens in Termux.
 1. Fetch her from GitHub:
 
    ```
-   curl -L -o bourne-free.tar.gz https://github.com/eagle7771190-crypto/bourne-free/archive/refs/heads/main.tar.gz
+   curl -L -o bourne-free.tar.gz https://github.com/juppoop6-tech/bourne-free/archive/refs/heads/main.tar.gz
    ```
 2. Unroll the ball GitHub packed:
 
